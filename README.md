@@ -1,6 +1,6 @@
 # Tharun Ponnaganti
 
-Data scientist with 7+ years turning data into decisions, focused on **marketing measurement, experimentation, and applied machine learning**. I build the models and metrics that help teams decide where to invest, what to target, and how to measure impact.
+Data scientist with 8+ years turning data into decisions, focused on **marketing measurement, experimentation, and applied machine learning**. I build the models and metrics that help teams decide where to invest, what to target, and how to measure impact.
 
 - Data Scientist at Blue Cross Blue Shield of South Carolina
 - Previously Applied Data Scientist at dunnhumby — marketing analytics for Tesco and Walmart
