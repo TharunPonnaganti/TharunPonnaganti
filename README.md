@@ -14,7 +14,7 @@ Data scientist with 8+ years turning data into decisions, focused on **marketing
 
 ## Featured projects
 
-- **[marketing-mix-model](https://github.com/TharunPonnaganti/marketing-mix-model)** — Marketing mix model in Python: adstock + saturation, channel ROI decomposition, holdout validation
+- **[marketing-mix-modeling](https://github.com/TharunPonnaganti/marketing-mix-model)** — Marketing mix model in Python: adstock + saturation, channel ROI decomposition, holdout validation
 - **[block-bootstrap-risk-simulator](https://github.com/TharunPonnaganti/block-bootstrap-risk-simulator)** — Non-parametric portfolio risk: circular block bootstrap, VaR/CVaR, drawdown, walk-forward calibration
 - **Airbnb property price prediction** — Pricing models (Random Forest, Gradient Boosting) with business insights (https://github.com/TharunPonnaganti/Airbnb-Host-property-price-prediction-and-Business-Insights).**
 - **[SCSL-Project](https://github.com/TharunPonnaganti/SCSL-Project)** — KPIs that correlate with higher student-loan default risk
